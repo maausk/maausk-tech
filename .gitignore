@@ -1,0 +1,15 @@
+# Credenciales — nunca al repositorio
+config.php
+.env
+*.key
+*.pem
+
+# Dependencias regenerables
+node_modules/
+vendor/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+*.bak
